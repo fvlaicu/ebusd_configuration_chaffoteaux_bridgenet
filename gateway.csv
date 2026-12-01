@@ -1,0 +1,28 @@
+# WiFi Gateway (address 0x84) - ported from:
+# https://github.com/wrongisthenewright/ebusd-configuration-ariston-bridgenet
+# Compatible with Ariston/Chaffoteaux/Elco BridgeNet systems
+
+############################################################################################
+####                             WIFI GATEWAY RELATED MESSAGES                          ####
+############################################################################################
+
+# Gateway direct asks / writes
+r9,gateway,gateway_wifi,Gateway Wifi,,84,2000,0921,,s,IGN:1,,,,,s,onoff
+w,gateway,gateway_wifi,Gateway Wifi,,84,2020,0921,,m,onoff
+
+r9,gateway,gateway_ntp,Gateway NTP enabled,,84,2000,1421,,s,IGN:1,,,,,s,onoff
+w,gateway,gateway_ntp,Gateway NTP Enabled,,84,2020,1421,,m,onoff
+
+r9,gateway,gateway_wifi_state,Gateway Wifi State,,84,2000,cc4b,,s,IGN:1,,,,,,UCH,0=off;1=initalizing;2=idle;3=ap_initializing;4=ap_mode;5=conecting;6=wifi_connected;7=cloud_init;8=cloud_connected;9=error
+
+r9,gateway,gateway_wifi_signal,Gateway Wifi Signal Level,,84,2000,c3f0,,s,IGN:1,,,,,,UCH
+
+r9,gateway,gateway_activation_state,Gateway Activation,,84,2000,c4f0,,s,IGN:1,,,,,,UCH,0=not_connected;1=not_activated;2=activated
+
+r9,gateway,gateway_sw_update,Gateway SW Update,,84,2000,c89c,,s,IGN:1,,,,,,UCH,0=initializing;1=waiting;2=upd_micro_1;3=upd_micro_2
+
+r9,gateway,internet_weather,Internet Weather,,84,2001,0488,,s,IGN:1,,,,,s,onoff
+w9,gateway,internet_weather,Internet Weather,,84,2020,0488,,m,onoff
+
+b,gateway,internet_weather_temp_offset,Internet Weather Temp Offset,,fe,200e,7426,,,IGN:2,,,,,,SIN,10,°C
+w,gateway,internet_weather_temp_offset,Internet Weather Temp Offset,,fe,2020,7426,,m,SIN,10,°C
